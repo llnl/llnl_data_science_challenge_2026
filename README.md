@@ -73,7 +73,9 @@ The reconstructed CT volume can be viewed as individual two-dimensional slices o
 In the first half of the challenge, we will gradually build an agentic workflow from scratch using the **Codex CLI** and/or the **Codex application** where appropriate. You will learn how to transition from traditional scripting to autonomous agent-driven materials science.
 
 ### Simulated Dataset with Defects
-For this challenge, we will use the [X-ray CT Data of Additively Manufactured Octet Lattice Structures](https://data-science.llnl.gov/open-data-initiative) from DSI's Open Data Initiative. This dataset contains simulated X-ray CT data of additively manufactured lattice structures with common, manually inserted defects: bent, broken, missing, and thin struts, as well as dross defects. 
+For Part 1, we will use the PacificVis dataset. It contains simulated X-ray CT data of additively manufactured lattice structures with manually inserted defects, including bent, broken, missing, and thin struts, as well as dross.
+
+Click **X-Ray CT Data of Additively Manufactured Octet Lattice Structures** on the [LLNL Open Data Initiative page](https://data-science.llnl.gov/open-data-initiative), then click **Data** to open the dataset at the [UC San Diego Library](https://library.ucsd.edu/dc/object/bb5504389k).
 
 Each sample includes:
 * **An input CAD model:** A triangle mesh (`.obj/.stl`) of the structure. 
@@ -316,9 +318,9 @@ In the second half of the challenge, the training wheels come off. You are free 
 
 ### New Dataset: Octet Lattices with Missing Struts
 
-For the final project, we will focus on a more complex, real-world dataset: **X-ray CT scan of octet lattice structures with intentionally missing struts**, which is available in **.data/missing_struts**. 
+For the final project, we will use X-ray CT scans of octet lattice structures with intentionally missing struts. Download the [missing-struts dataset from LLNL](https://gdo172.llnl.gov/).
 
-These dataset files are tracked with Git LFS, so Git LFS must be installed before pulling the full data:
+The repository also includes files in `data/missing_struts/`. Install Git LFS and run the following command to retrieve those files:
 
 ```bash
 git lfs pull
